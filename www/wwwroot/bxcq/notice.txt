@@ -1,0 +1,14 @@
+[
+    {
+        "title": "游戏介绍",
+        "text": "<font size=28 color=\"#28ee01\">【冰雪传奇】</font>\n<font size=24 color=\"#e50000\" bold=\"true\">★★★已修复跨服、换装、小地图移动等bug★★★\n<font size=24 color=\"#e50000\" bold=\"true\">★★★游戏仅限学习和自娱，禁止商用★★★\n★★★尊重大家劳动成果，不会关服★★★\n★★★尽情体验游戏的快乐吧！★★★\n\n截止 2022年02月17日：\n榜一玩家：\n榜二玩家：\n榜三玩家：\n\n★★★关注公众号 echeverra 获取源码和GM权限★★★</font>\n\nH5游戏推荐：\n经典传奇类游戏《大天使之剑》：http://39.105.134.68:81\n经典传奇类游戏《雷霆传奇》：http://ltcq.echeverra.cn\n西游回合制游戏《决战天宫》：http://xy.echeverra.cn"
+    },
+    {
+        "title": "上线福利",
+        "text": "<font size=28 color=\"#28ee01\">【上线福利】</font>\n<font size=24 color=\"#e50000\" bold=\"true\">★1：上线赠送10W银两(商城随便买买买)★ </font>\n<font size=24 color=\"#e50000\" bold=\"true\">★2：签到送大量充值卡,等级,转生达标再送大量红包★ </font>\n<font size=24 color=\"#eee104\">★3：上线泡点完送100张特权令 直接激活紫卡特权\n<font size=24 color=\"#e50000\" bold=\"true\">★4：沙巴克城主奖励1W充值卡,沙城泡点送充值卡★ </font></font>\n<font size=24 color=\"#e50000\" bold=\"true\">★5：挑战BOSS掉充值卡,爆率高,后期添加更多BOSS掉充值卡★ \n<font size=24 color=\"#e50000\" bold=\"true\">★6：世界BOSS击杀爆1000充值卡,最后一击额外爆100充值卡★ </font></font>\n<font size=20</font>"
+    },
+    {
+        "title": "充值比例",
+        "text": "<font size=28 color=\"#28ee01\">【充值比例】</font>\n<font size=24</font>\n<font size=20 color=\"#e0ae75\">  1、 10元——20000元宝</font>\n<font size=20 color=\"#e0ae75\">  2、 30元——60000元宝</font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  3、 50元——100000元宝</font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  4、 100元——200000元宝 </font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  5、 300元——600000元宝  </font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  6、 500元——1000000元宝</font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  7、 1000元——2000000元宝  </font><font size=20 </font>\n<font size=20 color=\"#e0ae75\">  8、 3000元——10000000元宝</font><font size=20 </font>\n<font size=20</font>"
+    }
+]

@@ -1,0 +1,179 @@
+body,div,ul,ol,li,dl,dt,dd,p,span,a,img,em,input,button,tr,th,td,h1,h2,h3,h4,h5,h6,h7{margin:0px; padding:0px;}
+body{width: 595px; height: 375px; font-size:12px; font-family:"Microsoft Yahei"; overflow-x:hidden;}
+ul,ol,li,dl,dt,dd,p,span,a,img,em,i,input,button,tr,th,td,h1,h2,h3,h4,h5,h6,h7{list-style-type:none; border:none; font-style:normal; background:none; outline:none;}
+a{text-decoration:none;}
+a:hover{text-decoration:underline;}
+.clearfix{*zoom:1;}
+.clearfix:after{height:0; font-size:0; display:block; clear:both; overflow:hidden; visibility:hidden; content:"";}
+.f_l{float:left;}
+.f_r{float:right;}
+.none{display:none;}
+.indent{text-indent:-999px; overflow:hidden;}
+.f12{font-size:12px;}
+.f14{font-size:14px;}
+.f16{font-size:16px;}
+.f18{font-size:18px;}
+.f20{font-size:20px;}
+.f22{font-size:22px;}
+.f24{font-size:24px;}
+.mr10{margin-right: 10px;}
+.w173{width: 212px;}
+.h121{height: 121px;}
+
+
+
+.wrap{width: 595px; height: 375px; background: url(../images/wrap.jpg) no-repeat; position: relative; overflow: hidden; margin: 0 auto;}
+
+
+/*登录前*/
+.issue{width:100%; padding-left: 2px;}
+/*幻灯*/
+.slider{width: 294px;height:172px; overflow:hidden; margin-bottom: 4px; position:relative; float: left;}
+.slider .bd{height:100%; display:block;}
+.slider .hd{position:absolute; bottom:10px; left:10px;}
+.slider .hd li{width:16px; height:5px; background:#ffffff; border-radius: 5px; text-indent:-999px; overflow:hidden; margin-right:5px; float:left; cursor:pointer;}
+.slider .hd li.on{background:#ffb200;}
+
+/*新闻*/
+.news{width: 298px; height:170px; color:#fff; overflow: hidden; position:relative;}
+.news dt{height: 34px; background: url(../images/news_tit.jpg) no-repeat; position: relative;}
+.news dt a{width: 48px; height: 14px; position: absolute; top: 50%; right: 13px; margin-top: -7px;}
+.news dd{height: 100%; ;overflow:hidden; padding:0px 15px;background-color: rgba(66, 55, 54, 0.549);}
+.news dd p{color: #999999;height:25px; line-height:25px; *height:22px; *line-height:22px; border-bottom:1px dashed #535353; overflow:hidden; position:relative;}
+.news dd p.hide{border: 0;}
+.news dd i{color:#999999; margin-right:6px; float: left;}
+.news dd a{max-width:206px; color:#999999 !important; text-overflow:ellipsis; white-space:nowrap; overflow:hidden; float:left;}
+.news dd p:hover i, .news dd p:hover a { color:#ffb200 !important; text-decoration:none; }
+.news dd a:hover{color:#ffb200 !important; text-decoration:none;}
+.news dd a.active{color: #ffb200 !important;}
+.news dd span{float:right;}
+
+
+/*登录*/
+.user_box{width:270px; height: 302px; color:#ce8219; padding:0 0; display:inline; position: relative; top: 10px; margin-left: 10px;}
+.user_box dt{position:relative;}
+.user_box dt i{width:88px; height:25px; background:url(../images/login_tit2.png) no-repeat; display:block; margin:10px auto;margin-left: 100px;}
+.user_box dt label{height:35px; display:block; margin-bottom:6px; position:relative;}
+.user_box dt label em{width:32px; height: 17px; background-image:url(../images/user_em.png); text-indent: -999px; overflow: hidden; position: absolute; top: 11px; left: 0;}
+.user_box dt label em.zh{background-position: 0px -4px;}
+.user_box dt label em.mm{background-position: 0px -39px;}
+.user_box dt label .input{width:218px; height:33px; line-height:33px; color:#ffffff; background:#211e21; border:1px solid #5c2a2a; padding: 0 4px; float: right; *margin-top:-1px;}
+.user_box dt .links{margin-top: 15px; padding-left: 40px;}
+.user_box dt .links a{font-size: 14px; color:#ce8219;}
+.user_box dt .links a:hover{color:#ffd675; text-decoration:none;}
+.user_box dt .links a input{vertical-align:middle; margin-right:2px;}
+.user_box dd{text-align:center; position: absolute;top: 60px;left:335px}
+.user_box dd .btn{width: 212px; height: 58px; background: url('../images/btns.png') no-repeat; display:inline-block; cursor:pointer;}
+.user_box dd .start{background-position: 0 0;}
+.user_box dd .start:hover{background-position: -212px 0;}
+.user_box dd .return{color:#ce8219; font-size:14px; display:block; margin:6px auto 15px;cursor: pointer; text-decoration: underline;}
+.user_box dd .log_btn_ico{text-align:center; position: relative; right: 2px; font-size:14px;}
+.user_box dd .log_btn_ico a{vertical-align: middle;}
+.user_box dd .log_btn_ico span{position: relative; top: 2px;}
+
+
+
+/*新用户注册*/
+.mod-register-wp{width:595px; height:375px; background: url(../images/register-wp.jpg?202012282001) no-repeat; position: absolute; top:0px; right:0px; z-index: 9; }
+.register-tab{padding: 18px 0 20px 172px;}
+.register-tab li{width:86px; height:21px; background-image:url(../images/user_tit.png); margin:0 30px; float: left; cursor:pointer;}
+.register-tab li.account_ico{background-position: 0 0;}
+.register-tab li.account_ico.active{background-position:0 -21px;}
+.register-tab li.phone_ico{background-position:0 -42px;}
+.register-tab li.phone_ico.active{background-position:0 -63px;}
+.register-tab-con{ padding: 0 0 0 103px; color:#b1a094;}
+.w-item{height:30px; line-height:30px; display: block; margin-bottom:4px;}
+.w-item-h{height:auto; margin-top: -5px; margin-bottom: 0 !important; position:relative;}
+.w-item .w-label{width:100px; height:100%; font-size: 16px; padding-right:6px; text-align:right; float:left}
+.w-item .w-input,.w-item .w-input-m,.w-item .w-input-s{width:205px; height:24px; line-height:24px; color: #b1a89a; background:#30201b; border:1px solid #5a4429; padding:0 6px; float:left;}
+.w-item .w-input-m{width:160px}
+.w-item .w-input-s{width:160px}
+.w-item .w-div-captcha{ width: 219px;height:auto;min-height:28px;line-height:28px;font-size:12px;position:relative; float: left;}
+.w-item .icon-cb{display:inline-block;vertical-align:middle;width:17px;height:17px;position:relative;top:-2px;margin-right: 6px;}
+.w-item .w-submit{width:185px;height:50px; background:url(../images/btns.png) 0 -61px; cursor:pointer; margin:10px 36px 0 120px; display: inline-block; position: relative;}
+.w-item .w-submit:hover {background-position: -185px -61px;}
+.w-item .w-btn{display: block; width:90px; height:24px; font-size: 12px; line-height:24px; border-left: 1px solid #5a4429; text-align: center;color:#fff;background:#930600; cursor: pointer;position:absolute;top: 1px; right: 1px;}
+.w-item .w-btn:hover{color:#fff !important;background: #be0700;}
+.w-button-disabled, .w-button-disabled:hover { color: #fff; background: #ccc!important; cursor: default; }
+.w-item .w-tips{height: 30px; color:#9fa0a0; float: left; padding-left: 4px;}
+.w-item .w-tips .error{color:#fe0202}
+.w-item .w-tips .correct{ display:inline-block; width: 19px; height: 19px; background-position: 0px -25px; margin-top: 4px;}
+.w-item-imgcode {position: relative;}
+.w-item-imgcode .w-input {width: 122px;}
+.w-item-imgcode .w-tips {padding-left: 87px;}
+.w-item-imgcode .imgcode {position: absolute; left: 245px; top: 0; width: 80px; height: 26px; cursor: pointer;}
+.php-code{overflow: hidden;line-height: 30px;text-align: center;margin:2px 0 0 56px;cursor:pointer;position:absolute;top: 4px;right: 8px;}
+.w-item .icon-cb{background-position:0px 0px}.w-item .icon-cbed{background-position:-29px 0px}.w-item .icon-cb,.w-item .icon-cbed,.w-item .w-tips .correct{background-image: url(../images/2017/register.png); background-repeat: no-repeat;}
+.old_user{position: absolute; left: 166px; top: 16px; color:#fcb838; font-size:14px; margin-left:148px;}
+
+
+
+/*登录后*/
+.login_after{height:100%;}
+
+.user_infor{color:#ce8219;}
+.user_infor dt{height:29px; line-height:29px; background:url(../images/icon_tips.png) 374px center no-repeat #0f0b0a; padding: 0 14px;}
+.user_infor dt span{color:#ffffff; margin-right:6px;}
+.user_infor dt .logout{color:#95250b; text-decoration:underline; margin-left:10px;}
+.user_infor dt .logout:hover{color:#f14c26;}
+.user_infor dd{height:84px; padding:0 14px;}
+.user_infor dd .ser_info li{line-height:36px; margin-top:4px;}
+.user_infor dd .ser_info a{color:#ce8219;}
+.user_infor dd .ser_info a:hover{color:#efad10;}
+.user_infor dd .user_ser p{height:36px; display: block; margin-top:4px;}
+.user_infor dd .user_ser span{width:74px; line-height:36px; float:left;}
+.user_infor dd .user_ser a{float:left;}
+
+.ser_quick{height:22px; line-height:22px; color:#757575; position: absolute; top:6px; right:15px;}
+.ser_quick em{float: left;}
+.ser_quick .input{width:92px; height:21px; line-height:21px; color:#fff; background:#080808; border: 1px solid #5a270a; border-radius: 3px; text-align:center; margin:0 5px; float:left; display:inline;}
+.ser_quick .btn{width:69px; height:21px; background:url(../images/ser_quick.jpg) -10px -10px; float:left; cursor:pointer;}
+.ser_quick .btn:hover{background-position: -10px -51px;}
+
+.ser_tit{height: 36px; line-height: 36px; color:#757575;}
+
+.list{color:#f7e0ae; padding:0 14px; position:relative;}
+.list dt{height:22px; overflow:hidden; padding: 10px 0px;}
+.list dt a{min-width:60px; line-height:22px; color:#ffffff; background:#ce6d04; text-align:center; margin-right:4px; float:left; cursor:pointer;}
+.list dt a:hover,.list dt a.on{color:#ffffff; background:#ce6d04; text-decoration:none;}
+.list dd ul{height:156px; overflow-y:auto; position:relative;}
+.list dd li{margin:0 10px 4px 0; float:left; display:inline; *position:relative;}
+
+.ser_btn{ width: 127px; height: 29px; line-height:29px; color:#fffe94; background:url(../images/ser_btn.jpg) -10px -10px; text-align:center; display:block; padding:0 6px 0 24px; position:relative;}
+.ser_btn:hover{color:#ffffb5; background-position:-10px -59px; text-decoration:none;}
+.ser_btn em{width:14px; height:14px; background-image:url(/images/sgzz2/pc/ser_ico.png); text-indent:-999px; overflow:hidden; position:absolute; top:50%; left:10px; margin-top:-7px;}
+.ser_btn em.ico_1{background-position:0 0;}
+.ser_btn em.ico_2{background-position:0 -14px;}
+.ser_btn em.ico_3{background-position:0 -28px;}
+.ser_btn em.ico_4{background-position:0 -42px;}
+
+
+
+/*第三方登录*/
+.third-login-qq, .third-login-wx, .third-login-wb { display:inline-block; width: 24px; height: 23px; background: url(/images/cms_style_2015/other_login_icos.png) no-repeat; vertical-align: top; margin: 2px 0 0 2px!important; }
+.third-login-wx { background-position: -28px 0;}
+.third-login-wb { background-position: -57px 0;}
+.third-login-qq:hover { background-position: 0 -23px;}
+.third-login-wx:hover { background-position: -28px -23px;}
+.third-login-wb:hover { background-position: -57px -23px;} 
+/*第三方登录*/
+
+
+
+/* 用户第一次登录 */
+.newer{height: 286px; background:url(../images/newer.jpg) center top no-repeat; position: relative;}
+.newer_info{width: 565px; height: 52px; color: #b89e80; background:#120908; padding: 23px 15px; border-top: 1px solid #c68c31; margin:280px 0 0 0;}
+.newer_info dt{line-height: 20px; margin-bottom: 8px;}
+.newer_info dt span{color: #ffab49;}
+.newer_info dt a{color: #e42e20; text-decoration: underline; display: inline-block; margin-left: 20px;}
+.newer_info dt a:hover{text-decoration: none;}
+.newer_info dd{line-height: 20px;}
+.newer_info dd em{float: left;}
+.newer_info dd a{color: #ffab49; text-decoration: underline;}
+.newer_info dd a.f_r{float: none; margin-left: 30px;}
+.newer_info dd a:hover{text-decoration: none;}
+.newer_info dd .ser{width: 80px; height: 20px; line-height: 20px; color: #fff; background: #9f0600; border-radius: 3px; text-decoration: none; text-align: center;}
+.newer_info dd .ser:hover{background:#d00800; text-decoration: none;}
+
+.newer_start{position: absolute; bottom: -72px; right: 15px; width: 219px; height: 61px; background: url(../images/btns.png) 0 -108px; margin:256px 0 0 0;}
+.newer_start:hover{background-position:  -225px -108px;}

@@ -1,0 +1,267 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="chrome=1,IE=edge">
+	<title>冰雪传奇</title>
+	<link rel="stylesheet" type="text/css" href="css/pc.css" />
+	<link rel="stylesheet" href="css/tn_code.css" />
+	<script type="text/javascript" src="js/ajax.js"></script>
+	<script type="text/javascript" src="js/jquery.SuperSlide.2.1.1.js"></script>
+	<script type="text/javascript" src="js/tn_code.js"></script>
+	<!--[if IE 6]>
+	<script type="text/javascript" src="/js/DD_belatedPNG_0.0.8a-min.js?20220103145611"></script>
+	<script type="text/javascript">
+		//<![CDATA[
+		DD_belatedPNG.fix('*');
+		 //]]>
+	</script>
+	<![endif]-->
+	<meta name="frontend" content="hongjian">
+</head>
+<body scroll="no">
+
+	<script>
+		/* 微端自动登录逻辑 */
+		(function() {
+			var AUTO_LOGIN_KEY = 'wd_auto_login';
+			var AUTO_LOGIN = dealCookie(AUTO_LOGIN_KEY);
+			var IS_AUTOLOGIN = !!AUTO_LOGIN;
+			var IS_FIRSTTIME = false;
+			var USER = null;
+						 
+			USER = Array;
+						
+			// alert('IS_AUTOLOGIN: ' + IS_AUTOLOGIN);
+			// alert('USER: ' + USER);
+			if (IS_AUTOLOGIN && USER) { // 设置了自动登录标识（前端设置） 且已经登录过了，自动进入最新服
+				// alert('AUTOLOGIN!');
+				dealCookie(AUTO_LOGIN_KEY, '', {expires: -1});
+				location.href = 'pc_game_sbcq.php?do=entergame&server=9018&username=c945124';
+				return;
+			}
+
+			addHandler(window, 'load', function () { 
+				// alert('onload!');
+				onLoad();
+			});
+
+			function onLoad() {}
+
+			/**
+			 * 处理 cookie
+			 * @param key [可选] cookie 键
+			 * @param value [可选] cookie 值； 有值 ? 设置 cookie key=val : 读取 cookie
+			 * @param options [可选] { expires?: number; path?: string; domain?: string, secure?: string }
+			 * @example 获取所有 cookie dealCookie()
+			 * @example 获取某个 cookie dealCookie('some')
+			 * @example 设置某个 cookie dealCookie('some', 'adaw')
+			 * @example 清除 cookie dealCookie('a', undefined, {expires: -1})
+			 */
+			function dealCookie(
+				key, 
+				value, 
+				options
+			) {
+				// set cookie
+				if (typeof value !== 'undefined') {
+					// key and value given, set cookie
+					options = options || {};
+
+					if (value === null) {
+						options.expires = -1;
+					}
+
+					var expires = '';
+
+					// tslint:disable-next-line: no-string-literal
+					if (options.expires && (typeof options.expires === 'number' || options.expires['toUTCString'])) {
+						var date;
+
+						if (typeof options.expires === 'number') {
+							date = new Date();
+							date.setTime(date.getTime() + (options.expires * 24 * 60 * 60 * 1000));
+						} else {
+							date = options.expires;
+						}
+
+						// use expires attribute, max-age is not supported by IE
+						expires = '; expires=' + date.toUTCString();
+					}
+
+					var path = '; path=' + (options.path || '/');
+					var domain = '; domain=' + (options.domain || location.hostname);
+					var secure = options.secure ? '; secure=' + options.secure : '';
+
+					document.cookie = [key, '=', encodeURIComponent(value || ''), expires, path, domain, secure].join('');
+				} else {
+					var cookies = {};
+					if (document.cookie && document.cookie !== '') {
+						var cookiesArr = document.cookie.split(';');
+						
+						for (var i = 0, len = cookiesArr.length; i < len; i += 1) {
+							var cookieStr = (cookiesArr[i] || '').replace(/^\s+|\s+$/g, '');
+							var splitArr = cookieStr.split('=');
+							var cookieKey = splitArr.shift(); // 以等号切分，取第一个为 KEY
+							var values = splitArr; // 剩余的作为值
+							var cookieValue = values.join('='); // 因为以等号切分， 后面的值如果有多个，就补回等号
+							cookies[cookieKey] = cookieValue;
+						}
+					}
+					
+					var _value = !!key ? cookies[key] : undefined;  
+					var returnVal = !!key ? _value : cookies;
+					return returnVal;
+				}
+			}
+			
+			/**
+			 * 添加事件句柄
+			 * @param elem 
+			 * @param type 
+			 * @param listener  
+			 */
+			function addHandler(elem, type, listener) {
+				try {
+					if (elem.addEventListener) {
+						elem.addEventListener(type, listener, false);
+					} else if (elem['attachEvent']) {
+						if ( type.indexOf('custom') !== -1 ) { // 自定义事件处理
+							if ( isNaN( elem[type] ) ) {
+								elem[type] = 0;
+							} 
+				
+							elem['attachEvent']('onpropertychange', function(event) {
+								event = event ? event : window.event;
+								if ( event.propertyName === type ) {
+									listener.call(elem);
+								}
+							});
+				
+							// 在元素上存储绑定的 propertychange 的回调，方便移除事件绑定
+							if ( !elem['callback' + listener] ) {
+								elem['callback' + listener] = function(event) {
+									event = event ? event : window.event;
+									if ( event.propertyName === type ) {
+										listener.call(elem);
+									}
+								};
+							}
+						} else { // 标准事件处理  
+							elem['attachEvent']('on' + type, listener);
+						}
+					} else {
+						// 在这里由于.与'on'字符串不能链接，只能用 []
+						elem['on' + type] = listener;
+					}
+				} catch (e) {}
+			}
+			
+			/**
+			 * 处理微端自动登录
+			 * @param {*} options {auto: boolean; account: string; password: string;}
+			 */
+			window['WD_AUTO_LOGIN'] = function(account, password, auto) {
+				// alert('account: ' + account);
+				// alert('password: ' + password);
+				// alert('auto: ' + auto);
+				
+				account = typeof account === 'string' ? account : '';
+				password = typeof password === 'string' ? password : '';
+				auto = typeof auto === 'string' ? auto === '1' : false;
+
+				if (auto) { // 自动登录
+					var $Form = $('<form method="post" action="http://wvw.4366.com/login.php" style="display: none;">\
+						<input type="hidden" name="do" value="login" />\
+						<input type="hidden" name="client" value="1" />\
+						<input type="hidden" name="gid" value="4650" />\
+						<input type="hidden" name="sid" value="9018" />\
+						<input type="hidden" name="gourl" value="' + location.href + '" />\
+						<input type="hidden" name="username" type="text" value="'+ account +'" />\
+						<input type="hidden" name="password" type="password" value="'+ password +'" />\
+					</form>');
+
+					// alert('login!');
+					dealCookie(AUTO_LOGIN_KEY, '1'); // 设置自动登录标识（前端设置）
+					$('body').append($Form);
+					$($Form).submit();
+				} else { // 设置账号密码
+					if (IS_FIRSTTIME) { // 跳过首次访问页面
+						// alert('old_user & reload!');
+						location.href = /[\?\&]old_user=1/i.test(location.href) ? location.href : (location.href + (/\?/.test(location.href) ? '&old_user=1' : '?old_user=1'));
+						return;
+					}
+					try {
+						$('#login-form-username').val(account);
+						$('#login-form-password').val(password);
+						// alert('setted!');
+					} catch(e) {}
+					onLoad = function() {
+						try {
+							$('#login-form-username').val(account);
+							$('#login-form-password').val(password);
+							// alert('setted!');
+						} catch(e) {}
+					}
+				}
+			}	
+
+			// alert('try external.LoginPageReady()');
+			try {
+				// 客户端接口 - 登录页面加载完成后调用
+				window.external.LoginPageReady();
+				// alert('LoginPageReady!');
+			} catch (error) {
+				// alert('LoginPageReady error!');
+				$.ajax({
+					url: 'http://wvw.4366.com/api/user_info_box.php',
+					data: {
+						'do': 'get_account_info',
+						'game_id': '4650'
+					},
+					dataType: 'jsonp',
+					jsonp: 'js_callback',
+					success: function(_res) {
+						if (_res && _res.login_account && _res.password) {
+							window['WD_AUTO_LOGIN'](_res.login_account,  _res.password, '1');
+						}
+					}
+				});
+			}
+		})();
+	</script>
+	<div class="wrap">
+		<!-- S 实名制注册 -->
+				<div class="newer">
+			<dl class="newer_info f_l">
+				<dt>
+					<span id="uid"></span>，欢迎您！<a onclick="location.href = 'index.html" class="login_out" style="cursor: pointer;">[退出]</a>
+				</dt>
+			</dl>
+
+			<a href="" class="newer_start f_r" id="entergameurl"></a>
+		</div>
+
+			</div>
+
+	<script type="text/javascript" src="js/client.js"></script>
+	<script type="text/javascript" src="js/jquery.validator.js"></script>
+	<script type="text/javascript" src="js/wd_register_referer.js"></script>
+	
+	<div class="__data__" data_id="" page="game" postfix="client_sbcq" style="display: none; "><div></div><span>预留</span></div>
+
+	<script>
+	function getQueryString(name) {
+		var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+		var r = window.location.search.substr(1).match(reg);
+		if (r != null) return unescape(r[2]); return null;
+    }
+	$(document).ready(function(){
+		var uid=getQueryString('uid');
+		var pswd=getQueryString('pswd');
+		$('#uid').text(uid);
+		$('#entergameurl').attr('href','../index1.html?user='+uid+'&pswd='+pswd);
+	});
+	</script>
+</body>
+</html>
