@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+ <meta name="applicable-device" content="mobile">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta content="width=device-width, initial-scale=1,maximum-scale=1.0,user-scalable=no" name="viewport"/>
+    <!-- 游戏全屏 -->
+    <meta content="true" name="full-screen"/>
+    <meta content="true" name="x5-fullscreen"/>
+    <meta content="true" name="360-fullscreen"/>
+    <!--iphone qq -->
+    <meta name="x5-orientation" content="portrait">
+    <meta name="x5-fullscreen" content="true">
+    <meta name="x5-page-mode" content="app">
+<title>冰雪传奇-用户登录</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+<meta name="description" content="">
+<meta name="keywords" content="">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<script src="assets/mobile2/js/jquery.js"></script>
+<script src="assets/mobile2/js/layer/layer.js"></script>
+<script src="assets/mobile2/js/cookie.js"></script>
+<script src="js/md5.js"></script>
+<link rel="stylesheet" href="assets/mobile2/css/main.css"/>
+	<script>
+	function isMobile() {
+	  var userAgentInfo = navigator.userAgent; 
+	  var mobileAgents = [ "Android", "iPhone", "SymbianOS", "Windows Phone", "iPad","iPod"];	 
+	  var mobile_flag = false;	 
+	  //根据userAgent判断是否是手机
+	  for (var v = 0; v < mobileAgents.length; v++) {
+		  if (userAgentInfo.indexOf(mobileAgents[v]) > 0) {
+			  mobile_flag = true;
+			  break;
+		  }
+	  }	 
+	   var screen_width = window.screen.width;
+	   var screen_height = window.screen.height;   
+	   //根据屏幕分辨率判断是否是手机
+	   if(screen_width < 500 && screen_height < 800){
+		   mobile_flag = true;
+	   }
+	   return mobile_flag;
+	}
+	$(function(){
+		var mobile_flag = isMobile(); // true为PC端，false为手机端
+		if(!mobile_flag){
+			window.location.href="index.html";
+		}
+		
+	});
+	</script>
+
+<script>
+//全局ajax loading事件
+// var layer_loading;
+
+// $(document).ajaxStart(function() {
+// 	layer_loading = layer.load(0, {shade: 0.8});
+// });
+// $(document).ajaxSuccess(function() {
+// 	layer.close(layer_loading);
+// });
+
+layer.config({ skin: 'dialogs' });
+</script>
+
+</head>
+<body>
+
+<div class="wrapper pagebg">
+<!-- 用户登录-账密登录 -->
+<div class="dialog account" id="account-login">
+	<h2 class="title">冰雪传奇-用户登录</h2>
+	<input type="text" id="user" placeholder="用户账号" onKeyUp="value=value.replace(/[\W]/g,'')">
+	<input type="password" id="pass" placeholder="用户密码">
+	<a href="javascript:process_login();" id="sub-x" class="button fit">一键注册/登录</a>
+</div>
+
+<!-- 用户登录-手机登录 -->
+
+<div class="gamebg" style="background-image: url(media/mobile.jpg); background-size: cover; "></div>
+</div>
+<!--<script src="cookie.js"></script>-->
+<script>
+$(window).load(function(){
+	layer.open({
+		type: 1, 
+		content: $('#account-login'), 
+		skin: 'loginbox',
+		closeBtn: 0, 
+		shade: 0.3, 
+		title: false
+	});
+});
+
+function process_login(){
+	var username=$.trim($('#user').val());
+	var password=$('#pass').val();
+	if(username==''){
+		layer.msg('账号不能为空', {icon: 5, offset: 't', shift: 6, shade: 0.8});
+		$('#user').focus();
+		return false;
+	}
+	if(password==''){
+		layer.msg('密码不能为空', {icon: 5, offset: 't', shift: 6, shade: 0.8});
+		$('#pass').focus();
+		return false;
+	}
+	let fm=new FormData();
+	fm.append('username',username);
+	fm.append('password',password);
+	fm.append('checkservice','on');
+	$.ajax({
+		url:'api/reg.php', /*接口域名地址*/
+		type:'post',
+		data: fm,
+		contentType: false,
+		processData: false,
+		dataType:'json',
+		success:function(res){
+			if(res.code==1){
+				layer.msg('登陆成功！', {icon: 1, offset: 't', time: 1000, shade: 0.8}, function(){
+					layer.closeAll();
+					window.location.href='../index.html?user='+username+'&pswd='+md5(password);
+				});
+			}else{
+				layer.msg(res.msg, {icon: 5, offset: 't', shift: 6, shade: 0.8});
+			}
+		},
+		error:function(e){
+			layer.msg('网页错误，请稍候重试。', {icon: 5, offset: 't', shift: 6, shade: 0.8});
+			return false;
+		}
+	});
+}
+</script>
+</body>
+</html>

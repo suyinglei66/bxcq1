@@ -1,0 +1,151 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>冰雪传奇</title>
+    <meta name="keywords" content="网页游戏绿色服，手机游戏绿色服，无限元宝绿色服，返利页游，充值高返利"/>
+    <meta name="description" content="本站提供最新网页游戏绿色服与手机游戏绿色服,无限元宝GM服,变态稀有游戏，提供网页游戏、手机游戏充值返利，高额变态返利。"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<link rel="shortcut icon" href="" type="image/x-icon" />
+    <script type="text/javascript" src="js/jquery-1.11.1.min.js?v=20211129017"></script>
+    <script type="text/javascript" src="js/layui.js?v=20211129017"></script>
+    <script type="text/javascript" src="js/md5.js?v=20211129017"></script>
+    <script type="text/javascript" src="js/base.js?v=20211129017"></script>
+	<link rel="stylesheet" type="text/css" href="css/layui.css?v=20211129023" >
+	<link rel="stylesheet" type="text/css" href="css/common.css?v=20211129023" >
+	
+    <link rel="stylesheet" type="text/css" href="css/game_common.css?v=20211129023" >
+    <script type="text/javascript" src="js/flash.js?v=20211129017"></script>
+	<style type="text/css">
+		body,.footer{background: #000000}
+		.main{height: 900px}
+		.flash_outer video{width:1920px;height:900px;margin-left:-960px;margin-top:-450px}
+		.flash_outer .bgimg{width:1920px;height:900px;margin-left:-960px;margin-top:-450px}
+		.view_box{
+			width: 1920px;
+			margin-left: -960px		}
+	</style>
+	<script>
+	function isMobile() {
+	  var userAgentInfo = navigator.userAgent; 
+	  var mobileAgents = [ "Android", "iPhone", "SymbianOS", "Windows Phone", "iPad","iPod"];	 
+	  var mobile_flag = false;	 
+	  //根据userAgent判断是否是手机
+	  for (var v = 0; v < mobileAgents.length; v++) {
+		  if (userAgentInfo.indexOf(mobileAgents[v]) > 0) {
+			  mobile_flag = true;
+			  break;
+		  }
+	  }	 
+	   var screen_width = window.screen.width;
+	   var screen_height = window.screen.height;   
+	   //根据屏幕分辨率判断是否是手机
+	   if(screen_width < 500 && screen_height < 800){
+		   mobile_flag = true;
+	   }
+	   return mobile_flag;
+	}
+	$(function(){
+		var mobile_flag = isMobile(); // true为PC端，false为手机端
+		if(mobile_flag){
+			window.location.href="mobile.html";
+		}
+		
+	});
+	</script>
+</head>
+<body>
+    <div class="main hide" id="main">
+		<div class="view_box">
+			<!-- 注册 -->
+			<link rel="stylesheet" type="text/css" href="css/006_common.css?v=20211129023" >
+<div id="reg_outer">
+	<form class="regBox" id="regBox">
+		<div class="regIpt clearfix">
+			<span class="fl label_one">创建用户</span> 
+			<input type="text" name="username" id="username" class="fl" maxlength="20">
+		</div>
+		<div id="msg1" class="regMsg name-msg">4-20个字符，字母，数字或下划线</div>
+		<div class="regIpt clearfix">
+			<span class="fl label_two">设置密码</span>
+			<input class="fl" type="password" name="password" id="password" maxlength="20">
+		</div>
+		<div id="msg2" class="regMsg pwd-msg" >长度6-20个字符</div>
+		<div class="regBtn">
+			<input type="button" id="regBtn" value="" onclick="Base.registerAjax('regBox');">
+		</div>
+		<div class="select_btn">
+			<input type="checkbox" name="checkservice" id="checkservice" checked class="checkservice">
+			<span class="select_span " id="agreement">我已阅读并同意<span onclick="Flash.protocal();">《用户协议及隐私协议》</span></span>
+		</div>
+		<!--<div class="login_method_box">
+			<div class="label"><em></em> &nbsp;其它账号登录 &nbsp;<em></em></div>			<a href="javascript:;" class="qq_login three_login" onclick="Base.three_login_click('http://www.4yx.com/autologin/login?type=qq&cid=5479&turn=1&bdid=18_0_278_0_10567560986685245159&url=http://www.4yx.com/play?gid=760')"></a>			<a href="javascript:;" class="wx_login three_login" onclick="Base.three_login_click('http://www.4yx.com/autologin/login?type=weixin&cid=5479&turn=1&bdid=18_0_278_0_10567560986685245159&url=http://www.4yx.com/play?gid=760')"></a>		</div>-->
+	</form>
+</div>			
+			<!-- 鼠标交互区域 -->
+					</div>
+        <!-- flash区域 -->
+		<div class="flash_outer">
+			<img src="media/2021122209497880.jpg" class="bgimg">
+			<video loop="loop" poster="" autoplay="autoplay" id="video">
+				<source src="media/2021122209495603.mp4" type="audio/mp4">
+			</video>
+		</div>
+    </div>
+    <!--<div class="footer" id="domain"><script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?1fd3a01f3c572bfb951d2c4858ebb39c";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script></div>-->
+	
+	<script type="text/javascript">
+    var memberId = 0;
+    var userName = '';
+    var siteId   = 35;
+    var canalId  = 5479;
+    var tempId = 278;
+    var is_blank = 1;//登录注册是否新窗口打开0否，1是
+	var game_id = 760;
+	
+    Base.siteId = siteId;
+    Base.canalId = canalId;
+    Base.memberId = memberId;
+    Base.userName = userName;
+    Base.tempId = tempId;
+	Base.is_blank = is_blank;
+    Base.init();
+    </script>
+    
+<script type="text/javascript" src="js/common.js?v=20211129017"></script>
+<!--<script type="text/javascript" src="js/count.js?v=20211129017"></script>-->
+<script type="text/javascript">
+    var f_temp_id = 0;
+    var temp_type = 3;
+    var adps = ''; 
+    //Count.init();
+    // 悬浮盒子下载
+    var show_gamebox = 0;
+    Base.gameboxDown();
+	// 谷歌加载mp4
+	Base.loadVideo();
+	var auto_data = {
+		temp_type: 0,
+		bg_dynamic: "",
+		dynamic_width: 1920,
+		dynamic_height: 900,
+		dynamic_align: 1, //0居中，1置顶
+		bg_img: "media/2021122209497880.jpg",
+		img_width: 1920,
+		img_height: 900,
+		img_align: 1, //0居中，1置顶
+		reg_box_position: 1, //0居中，1自定义
+		reg_box_top: 433,
+		reg_box_left: 808	}
+</script>
+
+</body>
+</html>
