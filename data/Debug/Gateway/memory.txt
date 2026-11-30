@@ -1,0 +1,5 @@
+ClientAlloc, alloc total:8389120, used:0 
+版本验收-网关服(sid=100, alloc total:0, used:0 
+版本验收-网关服(sid=100, alloc total:0, used:0 
+WorkSock_Alloc, alloc total:0, used:0 
+all: alloc total:8389120, used:0

@@ -1,0 +1,57 @@
+﻿DBServer =
+{
+	--服务器名称
+	ServerName = "版本验收-数据服(sid=1001)",
+	ServerIndex = 1,
+
+	--随机生成名字的名字库文件的文件名,相对路径
+	BoyNameFile = "BoyNameList.dat",
+	GirlNameFile = "GirlNameList.dat",
+	utf8=1,
+
+	--监听：数据服务
+	DBService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 32102
+	},
+
+	--连接：会话服务器
+	SessionServer = 
+	{ 
+		Address = "127.0.0.1", 
+		Port = 31000
+	},
+
+	--连接：日志服务器
+	LogServer = 
+	{ 
+		Address = "127.0.0.1", 
+		Port = 34000
+	},
+
+	--连接：名称服务器
+	NameServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207", 
+		Port = 35000
+	},
+    
+	--连接：跨服的DB
+	DBCenter = 
+	{
+		Address = "127.0.0.1", 
+		Port = 36000
+	},
+
+	--数据库连接配置
+	SQL = 
+	{ 
+		Host = "127.0.0.1", 	
+		Port = 3306, 
+		DBName = "actor_c1001",
+		DBUser = "root",
+		DBPass = "123456",
+	}
+}

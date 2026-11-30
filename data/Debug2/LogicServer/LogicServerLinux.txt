@@ -1,0 +1,59 @@
+﻿LogicServer =
+{
+
+	ServerName = "版本验收-逻辑服(sid=1002)",
+	ServerIndex = 2,
+    ServerOpenTime  = "2022-02-01 00:00:00",
+    --ServerCombineTime = "2023-12-21 8:00:00",
+    spguid=1,
+	
+	--监听：网关服务器
+	GateService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 23103
+	},
+
+	--连接：数据服务器
+	DbServer = 
+	{ 
+		Address = "127.0.0.1", 
+		Port = 32103
+	},
+
+	--连接：LocalLog服务器
+	LocalLogServer = 
+	{
+		Address = "127.0.0.1", 
+		Port = 33103
+	},
+	
+	--连接：会话服务器
+	SessionServer = 
+	{ 
+		Address = "127.0.0.1",
+		Port = 31000
+	},
+	
+	--连接：Log服务器
+	LogServer = 
+	{ 
+		Address = "127.0.0.1", 
+		Port = 34000
+	},
+
+	--连接：AM服务器
+	AMServer = 
+	{ 
+		Host = "127.0.0.1",
+		Port = 5660
+	},
+	
+	--连接：后台服务器
+	MgrServer = 
+	{
+		Host = "127.0.0.1", 
+		Port = 8500,
+	},
+
+}

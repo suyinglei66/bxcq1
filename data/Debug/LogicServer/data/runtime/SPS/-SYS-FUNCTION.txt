@@ -1,0 +1,673 @@
+FUNCTION                                 MIN      MAX      COUNT    AVG      SOURCE
+Lua::<NA>                                0        1        75       0        /data/Debug/LogicServer/data/language/LangCode.txt:3
++--Lua:local:func                        1        1        2        1        /data/Debug/LogicServer/data/functions/NpcEvent/NpcTeleport.txt:32
+|  +--C:field:enterScene                 1        1        2        1        
+|  |  +--Lua::<NA>                       1        1        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  +--Lua:local:func               1        1        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:289
+|  |  |  |  +--C:field:sendActivityData  1        1        2        1        
+|  |  |  |  |  +--Lua::<NA>              1        1        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  |  +--Lua:global:CheckReqData 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  |  |  +--Lua:field:?      0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:222
+|  |  |  |  |  |  |  |  +--Lua:global:GetBitData 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  
++--Lua:local:func                        0        1        28       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:49
+|  +--Lua:field:Remove                   0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1284
+|  |  +--C:field:removeConsume           0        1        25       0        
+|  |  |  +--Lua::<NA>                    0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  +--Lua:local:func            0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:381
+|  |  |  |  |  +--Lua:field:GetGlobalData 0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  
+|  |  |  +--Lua::<NA>                    0        1        25       0        /data/Debug/LogicServer/data/language/LangCode.txt
+|  |  
+|  +--Lua:global:getMoneyTreeAward       0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config
+|  |  
+|  +--Lua:global:SendLuckyTreeData       0        1        25       0        /data/Debug/LogicServer/data/language/LangCode.txt:7
+|  |  +--Lua:global:getLuckyTreeData     0        1        25       0        ./data/functions/GlobalFunction.txt
+|  |  
+|  +--Lua:field:CheckActorSources        0        1        50       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1260
+|  |  +--C:field:CheckActorSource        0        1        50       0        
+|  |  
+|  +--Lua:field:Give                     0        1        25       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1131
+|  |  +--C:field:giveAward               0        1        25       0        
+
+Lua::<NA>                                14       19       13       16       ./data/functions/GlobalFunction.txt:4
++--C:field:changeMoney                   14       19       13       16       
+|  +--Lua::<NA>                          0        12       170      1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  +--Lua:local:func                  0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:289
+|  |  |  +--C:field:sendActivityData     0        1        2        0        
+|  |  |  |  +--Lua::<NA>                 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  +--Lua:global:CheckReqData 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  |  +--Lua:local:func      0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:149
+|  |  |  |  |  |  |  +--Lua:global:GetBitData 0        1        30       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        30       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  |  +--C::<NA>    0        1        150      0        
+|  |  |  
+|  |  +--Lua:global:CheckReqData         0        12       116      1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  +--Lua:local:func               0        11       77       2        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:149
+|  |  |  |  +--Lua:global:GetBitData     0        1        4449     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  +--Lua:field:GetActorData 0        1        4449     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  +--C::<NA>             0        1        22245    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C::<NA>                0        1        16981    0        
+|  |  |  |  |  
+|  |  |  |  +--C:local:(for generator)   0        1        4526     0        
+|  |  |  |  |  
+|  |  |  |  +--Lua:global:DealClearAtvData 0        5        77       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:191
+|  |  |  |  |  +--Lua:global:GetBitData  0        1        4449     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        1        4449     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  +--C::<NA>          0        1        22245    0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        4449     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C::<NA>             0        1        16981    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:global:pairs         0        1        77       0        
+|  |  |  |  |  
+|  |  |  |  +--C::<NA>                   0        1        4824     0        
+|  |  |  |  
+|  |  |  +--Lua:local:func               0        1        13       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:161
+|  |  |  |  +--Lua:field:GetActorData    0        1        13       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  
+|  |  |  +--Lua:local:func               0        1        13       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:201
+|  |  |  |  +--C::<NA>                   0        1        117      0        
+|  |  |  |  
+|  |  |  +--Lua:field:?                  0        1        77       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:222
+|  |  |  |  +--C:local:(for generator)   0        1        4280     0        
+|  |  |  |  |  
+|  |  |  |  +--Lua:field:GetActorData    0        1        77       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  |  
+|  |  |  |  +--C::<NA>                   0        1        4376     0        
+|  |  |  
+|  |  +--Lua:local:func                  0        3        13       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:192
+|  |  |  +--C:field:sendActivityData     0        3        2        1        
+|  |  |  |  +--Lua::<NA>                 0        3        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  +--Lua:global:CheckReqData 0        3        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  |  +--Lua:field:?         0        2        2        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--Lua:local:func      0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:138
+|  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  +--C::<NA>       0        1        10       0        
+|  |  |  
+|  |  +--Lua:local:func                  0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:300
+|  |  |  +--C:field:sendActivityData     0        1        39       0        
+|  |  |  |  +--Lua::<NA>                 0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  +--Lua:global:CheckReqData 0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  |  +--Lua:local:func      0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:156
+|  |  |  |  |  |  |  +--Lua:global:GetBitData 0        1        221      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:116
+|  |  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        221      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C::<NA>          0        1        442      0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:global:CheckInitActivity 0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:343
+|  |  |  |  |  |  +--Lua:global:GetGlobalData 0        1        39       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+
+Lua::<NA>                                0        33       106788   0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
++--Lua:local:func                        0        1        44       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:139
+|  +--Lua:global:nextMonthClear          0        1        44       0        /data/Debug/LogicServer/data/language/LangCode.txt:16
+|  |  +--Lua:field:GetGlobalData         0        1        44       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--C::<NA>                         0        1        132      0        
+|  
++--Lua:local:func                        0        33       2181     4        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:289
+|  +--Lua:global:UpdateData              0        5        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:245
+|  |  +--Lua:global:GetBitData           0        1        787      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  +--Lua:field:GetActorData       0        1        787      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        3935     0        
+|  |  |  |  
+|  |  |  +--C:field:getIntBit            0        1        228      0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        3023     0        
+|  |  |  
+|  |  +--C:field:sendTipmsg              0        1        113      0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        5        2172     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        5        10860    0        
+|  |  |  |  
+|  |  |  +--C:field:getStaticVar         0        1        2172     0        
+|  |  |  |  
+|  |  |  +--C:field:getEntityType        0        1        2172     0        
+|  |  |  
+|  |  +--Lua:global:getTypeCfg           0        1        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:77
+|  |  |  +--C:local:(for generator)      0        1        91507    0        
+|  |  |  
+|  |  +--C::<NA>                         0        5        19357    0        
+|  |  
+|  +--C:field:sendActivityData           0        33       2181     4        
+|  |  +--Lua::<NA>                       0        33       2181     4        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  +--Lua:global:CheckReqData      0        33       2181     4        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  +--Lua:field:?               0        2        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:222
+|  |  |  |  |  +--Lua:global:GetBitData  0        1        1791     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        1        1791     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  +--C::<NA>          0        1        8955     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C::<NA>             0        1        4915     0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:local:(for generator) 0        1        10928    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:field:GetActorData 0        1        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  +--C::<NA>             0        1        10905    0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:field:getStaticVar 0        1        2181     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:field:getEntityType 0        1        2181     0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C::<NA>                0        1        27104    0        
+|  |  |  |  |  
+|  |  |  |  +--Lua:local:func            0        33       2181     4        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:149
+|  |  |  |  |  +--Lua:global:GetBitData  0        4        208587   0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        3        208587   0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  +--C::<NA>          0        1        1042935  0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        208587   0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:field:getEntityType 0        1        208587   0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:field:getIntBit   0        1        36253    0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C::<NA>             0        1        897923   0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:field:writeInt       0        1        419355   0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:field:writeByte      0        1        208587   0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:local:(for generator) 0        1        210768   0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:global:DealClearAtvData 0        27       2181     1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:191
+|  |  |  |  |  |  +--Lua:global:GetBitData 0        11       208587   0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  |  +--Lua:field:GetActorData 0        11       208587   0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  +--C::<NA>       0        11       1042935  0        
+|  |  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        208587   0        
+|  |  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  |  +--C:field:getEntityType 0        1        208587   0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:field:getIntBit 0        1        36253    0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C::<NA>          0        5        897923   0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:global:pairs      0        1        2181     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:local:(for generator) 0        1        210768   0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        1        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  +--C::<NA>          0        1        10905    0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        2181     0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:field:GetActorData 0        1        2181     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  +--C::<NA>             0        1        10905    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C::<NA>                0        1        333467   0        
+|  
++--Lua:local:func                        0        1        308      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:204
+|  +--C:field:CheckGPActivityStartEnd    0        1        308      0        
+|  |  +--Lua::<NA>                       0        1        264      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  +--Lua:local:func               0        1        264      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:99
+|  |  |  |  +--Lua:field:ClearActorData  0        1        264      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:193
+|  |  |  |  |  +--C::<NA>                0        1        2904     0        
+|  |  
+|  +--Lua:field:GetActorData             0        1        308      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  +--C::<NA>                         0        1        1588     0        
+|  
++--Lua:local:func                        0        1        3436     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:156
+|  
++--Lua:local:func                        0        5        3968     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:381
+|  +--Lua:global:DealNewDay              0        1        3122     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:446
+|  |  +--Lua:field:GetActorData          0        1        3122     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        15618    0        
+|  |  |  |  
+|  |  |  +--C:field:getStaticVar         0        1        3122     0        
+|  |  |  |  
+|  |  |  +--C:field:getEntityType        0        1        3122     0        
+|  |  |  
+|  |  +--C:field:isSameDay               0        1        3122     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        3126     0        
+|  |  
+|  +--Lua:global:getTypeCfg              0        1        3968     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:205
+|  |  +--C:global:pairs                  0        1        3968     0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        21570    0        
+|  |  
+|  +--C:global:pairs                     0        1        3122     0        
+|  |  
+|  +--Lua:field:GetGlobalData            0        1        7090     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  +--C:field:getStaticVar            0        1        7090     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        35450    0        
+|  |  
+|  +--C:field:getCurrMiniTime            0        1        3122     0        
+|  |  
+|  +--Lua:field:GetActorData             0        1        3122     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  +--C::<NA>                         0        1        15610    0        
+|  |  |  
+|  |  +--C:field:getStaticVar            0        1        3122     0        
+|  |  
+|  +--C:local:(for generator)            0        1        31220    0        
+|  |  
+|  +--C:field:sendActivityData           0        1        3        0        
+|  |  +--Lua::<NA>                       0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  +--Lua:global:CheckReqData      0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  +--Lua:local:func            0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:272
+|  |  |  |  |  +--Lua:field:GetGlobalData 0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--C::<NA>                            0        4        36659    0        
+|  
++--Lua:global:CheckReqData               0        15       2866     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  +--Lua:local:func                     0        15       288      2        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:149
+|  |  +--Lua:global:GetBitData           0        2        15279    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  +--Lua:field:GetActorData       0        2        15279    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        76395    0        
+|  |  |  |  |  
+|  |  |  |  +--C:field:getStaticVar      0        2        15279    0        
+|  |  |  |  |  
+|  |  |  |  +--C:field:getEntityType     0        1        15279    0        
+|  |  |  |  
+|  |  |  +--C:field:getIntBit            0        1        4675     0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        57695    0        
+|  |  |  
+|  |  +--C:field:writeInt                0        1        30846    0        
+|  |  |  
+|  |  +--C:field:writeByte               0        1        15279    0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        15567    0        
+|  |  |  
+|  |  +--Lua:global:DealClearAtvData     0        6        288      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:191
+|  |  |  +--Lua:global:GetBitData        0        1        15279    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  +--Lua:field:GetActorData    0        1        15279    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  +--C::<NA>                0        1        76395    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:field:getStaticVar   0        1        15279    0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--C:field:getEntityType  0        1        15279    0        
+|  |  |  |  |  
+|  |  |  |  +--C::<NA>                   0        1        59631    0        
+|  |  |  |  
+|  |  |  +--C:local:(for generator)      0        1        15567    0        
+|  |  |  |  
+|  |  |  +--Lua:field:GetActorData       0        1        288      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        1440     0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        288      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        1440     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        20530    0        
+|  |  
+|  +--Lua:local:func                     0        1        59       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:local:func                     0        1        46       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:field:?                        0        1        44       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:field:?                        0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:736
+|  |  +--C:local:(for generator)         0        1        9638     0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:field:?                        0        5        288      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:222
+|  |  +--Lua:global:GetBitData           0        1        285      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  +--Lua:field:GetActorData       0        1        285      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--C:global:pairs                  0        1        288      0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        288      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        1488     0        
+|  |  |  |  
+|  |  |  +--C:field:getStaticVar         0        1        288      0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        5811     0        
+|  |  
+|  +--Lua:local:func                     0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  +--Lua:global:nextMonthClear       0        1        348      0        /data/Debug/LogicServer/data/language/LangCode.txt:16
+|  |  |  +--Lua:field:GetGlobalData      0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--Lua:field:GetGlobalData         0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  |  +--C:field:getStaticVar         0        1        348      0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        1740     0        
+|  |  |  
+|  |  +--Lua:field:GetMyRank             0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:171
+|  |  |  +--C:field:getRanking           0        1        348      0        
+|  |  |  |  
+|  |  |  +--C:field:getActorId           0        1        348      0        
+|  |  |  |  
+|  |  |  +--C:field:getItemPtrFromId     0        1        348      0        
+|  |  |  
+|  |  +--Lua:field:PushToPack            0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:137
+|  |  |  +--C:field:getHandle            0        1        348      0        
+|  |  |  |  
+|  |  |  +--C:field:getRanking           0        1        348      0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        1044     0        
+|  |  
+|  +--Lua:local:func                     0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:629
+|  |  +--Lua:global:getNowLv             0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--Lua:field:GetGlobalData         0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--C:field:writeByte               0        1        29072    0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        158      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        790      0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        9638     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        9864     0        
+|  |  
+|  +--Lua:field:?                        0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:343
+|  |  +--Lua:global:DealNewDay           0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:446
+|  |  |  +--Lua:field:GetActorData       0        1        156      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        780      0        
+|  |  |  
+|  |  +--Lua:field:GetGlobalData         0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        2300     0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        5238     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        11197    0        
+|  |  
+|  +--Lua:local:func                     0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:272
+|  |  +--Lua:global:DealNewDay           0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:446
+|  |  |  +--Lua:field:GetActorData       0        1        156      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--C:field:writeInt                0        1        5508     0        
+|  |  |  
+|  |  +--Lua:field:GetGlobalData         0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  |  +--C:field:getStaticVar         0        1        460      0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        2300     0        
+|  |  |  
+|  |  +--C:field:writeByte               0        1        11936    0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        460      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        2300     0        
+|  |  |  |  
+|  |  |  +--C:field:getEntityType        0        1        460      0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        5968     0        
+|  |  |  
+|  |  +--C:field:getIntBit               0        1        5508     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        31234    0        
+|  |  
+|  +--Lua:local:func                     0        1        44       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:field:?                        0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:163
+|  |  +--Lua:field:GetActorData          0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        1740     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        1392     0        
+|  |  
+|  +--Lua:local:func                     0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:107
+|  |  +--C:field:getDaysSinceOpenServer  0        1        348      0        
+|  |  |  
+|  |  +--C:field:writeByte               0        1        2088     0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        348      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        1740     0        
+|  |  
+|  +--Lua:field:?                        0        1        59       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:186
+|  |  +--Lua:field:GetActorData          0        1        59       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        295      0        
+|  |  |  |  
+|  |  |  +--C:field:getStaticVar         0        1        59       0        
+|  |  
+|  +--Lua:field:?                        0        1        46       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:271
+|  |  +--C::<NA>                         0        1        276      0        
+|  |  
+|  +--Lua:field:?                        0        1        1044     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:204
+|  |  +--Lua:field:GetActorData          0        1        1044     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        5220     0        
+|  |  |  
+|  |  +--Lua:global:GetBitData           0        1        1352     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:116
+|  |  |  +--Lua:field:GetActorData       0        1        1352     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        6760     0        
+|  |  |  |  |  
+|  |  |  |  +--C:field:getStaticVar      0        1        1352     0        
+|  |  |  |  
+|  |  |  +--C:field:getIntBit            0        1        1352     0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        1352     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        6912     0        
+|  |  
+|  +--Lua:local:func                     0        1        1044     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:156
+|  |  +--C:field:writeInt                0        1        12876    0        
+|  |  |  
+|  |  +--C:field:writeByte               0        1        5916     0        
+|  |  |  
+|  |  +--C:local:(for generator)         0        1        6960     0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        1044     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        5220     0        
+|  |  |  
+|  |  +--Lua:global:GetBitData           0        1        5916     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:116
+|  |  |  +--Lua:field:GetActorData       0        1        5916     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        29580    0        
+|  |  |  |  |  
+|  |  |  |  +--C:field:getStaticVar      0        1        5916     0        
+|  |  |  |  |  
+|  |  |  |  +--C:field:getEntityType     0        1        5916     0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        5916     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        8976     0        
+|  
++--Lua:local:func                        0        1        21669    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:460
+|  +--Lua:field:GetGlobalData            0        1        21669    0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  +--C:field:getStaticVar            0        1        21669    0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        108345   0        
+|  |  
+|  +--C:field:isSameDay                  0        1        21669    0        
+|  |  
+|  +--C::<NA>                            0        1        21669    0        
+|  
++--Lua:local:func                        0        2        7223     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  +--Lua:global:nextMonthClear          0        2        7223     0        /data/Debug/LogicServer/data/language/LangCode.txt:16
+|  |  +--Lua:field:GetGlobalData         0        1        7223     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  |  +--C:field:getStaticVar         0        1        7223     0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        36115    0        
+|  |  |  
+|  |  +--C:field:getMonthOfNow           0        1        7223     0        
+|  |  |  
+|  |  +--C:field:getDayOfMonth           0        1        7223     0        
+|  |  |  
+|  |  +--C::<NA>                         0        2        21669    0        
+|  
++--Lua:global:CheckInitActivity          0        1        2429     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:343
+|  +--C:global:print                     0        1        27       0     
+|  |  
+|  +--Lua:global:GetActorData            0        1        2429     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  +--C::<NA>                         0        1        12203    0        
+|  |  |  
+|  |  +--C:field:getStaticVar            0        1        2429     0        
+|  |  
+|  +--Lua:global:GetGlobalData           0        1        2429     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  +--C:field:getStaticVar            0        1        2429     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        12145    0        
+|  |  
+|  +--Lua:local:func                     0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--C::<NA>                            0        1        4939     0        
+|  
++--Lua:local:func                        0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:125
+|  +--Lua:global:reqGetGiftBox           0        1        3        0        /data/Debug/LogicServer/data/language/LangCode.config:2
+|  |  +--Lua:field:Give                  0        1        2        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1131
+|  |  |  +--C:field:giveAward            0        1        8        0        
+|  
++--Lua:local:func                        0        16       37       1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:99
+|  +--Lua:global:reqGetAward             0        16       37       1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:6
+|  |  +--Lua:global:GetBitData           0        1        37       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  +--Lua:field:GetActorData       0        1        37       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--Lua:global:getIndexCfg          0        1        37       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config
+|  |  |  
+|  |  +--C:field:sendActivityData        0        15       15       3        
+|  |  |  +--Lua::<NA>                    0        15       15       3        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  +--Lua:global:CheckReqData   0        15       15       3        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  +--Lua:field:?            0        1        15       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:222
+|  |  |  |  |  |  +--C::<NA>             0        1        1024     0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:local:func         0        15       15       3        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:149
+|  |  |  |  |  |  +--Lua:global:GetBitData 0        1        1145     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        1145     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  +--C::<NA>       0        1        5725     0        
+|  |  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        1145     0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C::<NA>          0        1        4749     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C:field:writeByte   0        1        1145     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--Lua:global:DealClearAtvData 0        6        15       1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:191
+|  |  |  |  |  |  |  +--Lua:global:GetBitData 0        1        1145     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:109
+|  |  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        1145     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  |  +--C::<NA>    0        1        5725     0        
+|  |  |  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        1145     0        
+|  |  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  |  +--C::<NA>       0        1        4749     0        
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  +--C:local:(for generator) 0        1        1160     0        
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        1        15       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  |  |  |  
+|  |  |  |  |  |  +--C::<NA>             0        1        1263     0        
+|  |  |  
+|  |  +--Lua:field:Give                  0        1        15       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1131
+|  |  |  +--C:field:giveAward            0        1        22       0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        127      0        
+|  
++--Lua:local:func                        0        1        18       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:106
+|  +--Lua:global:reqGetAward             0        1        18       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:4
+|  |  +--Lua:global:SetBitData           0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:137
+|  |  |  +--Lua:field:GetActorData       0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  +--C::<NA>                   0        1        85       0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        18       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C:field:getEntityType        0        1        18       0        
+|  |  |  
+|  |  +--C:field:sendActivityData        0        1        17       0        
+|  |  |  +--Lua::<NA>                    0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  +--Lua:global:CheckReqData   0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  +--Lua:local:func         0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:156
+|  |  |  |  |  |  +--Lua:global:GetBitData 0        1        105      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:116
+|  |  |  |  |  |  |  +--Lua:field:GetActorData 0        1        105      0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  |  +--C:field:getStaticVar 0        1        105      0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:field:?            0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  
+|  |  +--Lua:field:Give                  0        1        17       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1131
+|  |  |  +--C:field:giveAward            0        1        51       0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        52       0        
+|  
++--Lua:local:func                        0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:152
+|  +--Lua:global:reqPurchaseGiftBox      0        1        99       0        /data/Debug/LogicServer/data/language/LangCode.txt:11
+|  |  +--Lua:field:Remove                0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1284
+|  |  |  +--C:field:removeConsume        0        1        99       0        
+|  |  |  |  +--Lua::<NA>                 0        1        98       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  +--Lua:local:func         0        1        98       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:381
+|  |  |  |  |  |  +--Lua:global:getTypeCfg 0        1        98       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:205
+|  |  |  |  |  |  |  +--C:local:(for generator) 0        1        1176     0        
+|  |  |  
+|  |  +--Lua:field:GetActorData          0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  +--C::<NA>                      0        1        495      0        
+|  |  |  
+|  |  +--Lua:field:CheckBagIsEnough      0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1
+|  |  |  
+|  |  +--C:field:sendActivityData        0        1        99       0        
+|  |  |  +--Lua::<NA>                    0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  +--Lua:global:CheckReqData   0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  +--Lua:field:?            0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:163
+|  |  |  |  |  |  +--Lua:field:GetActorData 0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  |  +--C::<NA>          0        1        495      0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:local:func         0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  |  
+|  |  |  |  +--Lua:global:CheckInitActivity 0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:343
+|  |  |  |  |  +--Lua:global:GetActorData 0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:176
+|  |  |  |  |  |  +--C::<NA>             0        1        495      0        
+|  |  |  |  |  |  
+|  |  |  |  |  +--Lua:global:GetGlobalData 0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  |  |  |  |  +--C::<NA>             0        1        495      0        
+|  |  |  
+|  |  +--Lua:field:Give                  0        1        99       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:1131
+|  |  |  +--C:field:giveAward            0        1        394      0        
+|  
++--Lua:local:func                        0        1        10       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:19
+|  +--Lua:global:operaResult             0        1        10       0        /data/Debug/LogicServer/data/language/LangCode.txt:13
+|  |  +--Lua:field:AllocOperReturn       0        1        10       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  
++--Lua:local:func                        0        1        14       0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:603
+|  +--Lua:global:activeOrderWar          0        1        3        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:278
+|  |  +--C:field:sendActivityData        1        1        1        1        
+|  |  |  +--Lua::<NA>                    1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  +--Lua:global:CheckReqData   1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  +--Lua:local:func         1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  
+|  +--Lua:global:buyOrderWarLv           0        1        5        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:188
+|  |  +--Lua:global:getNowLv             0        1        5        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  
++--Lua:local:func                        1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:258
+|  +--Lua:global:reqGetAward             1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:8
+|  |  +--Lua:global:UpdateActivity       1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:139
+|  |  |  +--C:field:sendActivityData     1        1        1        1        
+|  |  |  |  +--Lua::<NA>                 1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  |  |  +--Lua:global:CheckReqData 1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  |  |  +--Lua:local:func      1        1        1        1        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  
++--Lua:local:func                        0        1        1800     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:88
+|  +--Lua:global:OnRefer                 0        1        1800     0        /data/Debug/LogicServer/data/language/LangCode.config:1
+|  |  +--Lua:field:GetGlobalData         0        1        1800     0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:110
+|  |  |  +--C:field:getStaticVar         0        1        1800     0        
+|  |  |  |  
+|  |  |  +--C::<NA>                      0        1        9000     0        
+|  |  |  
+|  |  +--C::<NA>                         0        1        5412     0        
+|  
++--Lua:local:func                        3        3        1        3        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:82
+|  +--C:global:print                     1        1        1        1     
+
+Lua::<NA>                                0        1        1563     0        /data/Debug/LogicServer/data/language/LangCode.txt:15
++--Lua:local:func                        0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLoginHandler.txt:2
+|  +--Lua:global:SendLoginMail           0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLevelUpHandler.txt
+|  |  
+|  +--Lua:global:loadActorData           0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLoginHandler.txt:40
+|  |  +--Lua:global:loadPKModeDataFunc   0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLoginHandler.txt
+|  
++--Lua:local:func                        0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:235
+|  +--C:field:sendActivityData           0        1        4        0        
+|  |  +--Lua::<NA>                       0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:375
+|  |  |  +--Lua:global:CheckReqData      0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:357
+|  |  |  |  +--Lua:local:func            0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  |  |  |  
+|  |  |  +--Lua:global:CheckInitActivity 0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:343
+|  |  |  |  +--Lua:local:func            0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:215
+|  |  |  |  |  +--Lua:field:ClearActorData 0        1        4        0        /data/Debug/LogicServer/data/language/Zh-CN/TipMsg.config:
+|  
++--Lua:local:func                        0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLogoutHandler.txt:4
+|  +--Lua:global:SaveData                0        1        44       0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLogoutHandler.txt
+|  
++--Lua:local:func                        0        1        846      0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorConsumeGameGoldHandler.txt:2
+|  
++--Lua:local:func                        0        1        304      0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLevelUpHandler.txt:2
+|  +--Lua:global:SendLevelMail           0        1        304      0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLevelUpHandler.txt:8
+|  |  +--Lua:global:getActorMailData     0        1        304      0        /data/Debug/LogicServer/data/functions/ActorEvent/ActorLevelUpHandler.txt:93
+|  |  |  +--C::<NA>                      0        1        1824     0        
+|  |  |  |  
+|  |  |  +--C:field:getStaticVar         0        1        304      0        
+|  |  |  
+|  |  +--C:field:getActorId              0        1        304      0        
+
+ 
+ 
+ 
