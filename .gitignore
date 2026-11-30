@@ -1,0 +1,8 @@
+# Reinstallable Node.js dependencies
+node_modules/
+
+# Server runtime logs
+/data/**/log/
+/data/**/logs/
+/data/**/nohup.out
+/data/**/*.log

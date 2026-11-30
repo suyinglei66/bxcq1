@@ -1,0 +1,2 @@
+# Preserve required server binaries with Git LFS
+data/**/LogicServer/logicserver_[dr] filter=lfs diff=lfs merge=lfs -text
