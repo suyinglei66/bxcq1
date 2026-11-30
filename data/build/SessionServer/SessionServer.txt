@@ -1,0 +1,49 @@
+﻿SessionServer =
+{
+	--服务器名称
+	ServerName = "Zgame-SessionServer",
+	--SPID（运营商ID）定义
+	SPID = "wyi2",
+	spguid = 1,
+	fcmOpen=false,
+	checksign=0,
+    autoaccount = 1,
+	autocard = 1,
+ 	phptime = 1200,
+	--网关服务绑定地址和端口
+	GateService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 21000 
+	},
+
+	--会话服务绑定地址和端口
+	SessionService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 31000 
+	},
+
+	--日志服务器地址和端口
+	LogServer = 
+	{
+		Host = "127.0.0.1", 
+		Port = 34000
+	},
+	
+	-- AMServer
+	AMServer = {
+		Host = "127.0.0.1", 
+		Port = 5660
+	},
+
+	--数据库连接配置
+	SQL = 
+	{ 
+		Host = "127.0.0.1", 	
+		Port = 3306, 
+		DBName = "zgame_account", 
+		DBUser = "root", 
+		DBPass = "123456",
+	} --123456abc
+}

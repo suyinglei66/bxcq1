@@ -1,0 +1,61 @@
+<!--
+ * @Author: your name
+ * @Date: 2020-10-22 15:05:08
+ * @LastEditTime: 2020-10-27 15:15:52
+ * @LastEditors: Please set LastEditors
+ * @Description: In User Settings Edit
+ * @FilePath: \GameApp2-YY\index.html
+-->
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>怒斩屠龙</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="full-screen" content="true" />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <style>
+        html, body {
+            -ms-touch-action: none;
+            background: #000000;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <script>
+    /**
+  * 判断是否是手机
+  */
+    function isMobile() {
+        var isPhone = false;
+        var ua = navigator.userAgent.toLowerCase();
+        isPhone = (ua.indexOf('mobile') != -1 || ua.indexOf('android') != -1);
+        if (!isPhone) {
+            if (navigator.platform == "MacIntel" && navigator.maxTouchPoints > 1) {
+                isPhone = true;
+            }
+        }
+        return isPhone;
+    }
+    var urlData = window.location.search;
+    if (isMobile()) {
+        window.location.replace("https://fuguziyuan.bigrnet.com/fuguyeyou/gamePotato/potatoH5/index.html" + urlData);
+    } else {
+        window.location.replace("https://fuguziyuan.bigrnet.com/fuguyeyou/gamePotato/potatoPC/indexPC.html" + urlData);
+    }
+</script>
+
+</body>
+
+</html>

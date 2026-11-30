@@ -1,0 +1,29 @@
+LoggerServer = 
+{
+	--���ݿ��������
+	SQL = 
+		{ 
+			--Host = "192.168.0.207", 	
+			Host = "127.0.0.1", 	
+			Port = 3306, 
+			DBName = "zgame_log", 
+			DBUser = "root", 
+			DBPass = "123456",
+			utf8=1,
+		},
+	--��������������
+	Server = 
+		{ 
+			BindAddress = "0.0.0.0", 
+			Port = 34000 ,
+			ServiceName="LoggerServer",
+		},
+	
+	--����������Ϣ������
+	ChatLog = 
+		{ 
+			ServiceName="LogServer",
+			BindAddress = "0.0.0.0", 
+			Port = 35010 ,
+		},
+}

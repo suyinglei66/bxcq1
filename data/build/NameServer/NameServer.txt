@@ -1,0 +1,24 @@
+﻿NameServer =
+{
+	--服务器名称
+	ServerName = "zgame-nameserver",
+        spguid=1,
+        
+	--名称服务绑定地址和端口
+	NameService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 35000 
+	},
+
+	--数据库连接配置
+	SQL = 
+	{ 
+		--Host = "192.168.0.173", 	
+		Host = "127.0.0.1", 
+		Port = 3306, 
+		DBName = "zgame_name", 
+		DBUser = "root", 
+		DBPass = "123456" 
+	} --123456abc
+}

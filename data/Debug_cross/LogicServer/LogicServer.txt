@@ -1,0 +1,65 @@
+﻿LogicServer =
+{
+
+	ServerName = "Zgame逻辑服21",
+	ServerIndex = 21,
+    ServerOpenTime  = "2020-2-25 10:00:00",  --服务器的开区时间，必须按照这个格式写
+     -- ServerCombineTime = "2015-12-15 8:00:00",
+    spguid=1,
+	
+	--数据网关绑定地址和端口
+	GateService = 
+	{ 
+		Address = "127.0.0.1", 
+		Port = 23000 --23000
+	},
+
+	--会话服务器地址和端口
+	SessionServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207", 
+		Port = 31001
+	},
+	
+	--Log服务器绑定地址和端口
+	LogServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207", 
+		Port = 34000
+	},
+
+	LocalLogServer = 
+	{
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207",		--"127.0.0.1", 
+		Port = 33000
+	},
+	
+		
+	--数据服务器绑定地址和端口
+	DbServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address =  "192.168.0.207",
+		Port = 32000
+	},
+		
+	--AM服务器地址和端口
+	AMServer = 
+	{ 
+		Host = "127.0.0.1", 
+		--Host = "192.168.0.207", 
+		Port = 5660
+	},
+	
+	--后台服务器
+	MgrServer = 
+	{
+		Host = "127.0.0.1", 
+		--Host = "192.168.0.207",
+		Port = 8500,
+	},
+
+}

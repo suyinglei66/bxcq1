@@ -1,0 +1,51 @@
+SessionServer =
+{
+	--服务器名称
+	ServerName = "会话服(sid=1)",
+	--SPID（运营商ID）定义
+	SPID = "wyi2",
+	spguid = 1,
+	fcmOpen=false,
+	checksign=0,
+    autoaccount = 1,
+	autocard = 1,
+ 	phptime = 1200,
+
+	--监听：会话服务器
+	SessionService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 31000
+	},
+
+	--监听：网关服务器（无用）
+	GateService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 21001
+	},
+
+	--连接：Log服务器
+	LogServer = 
+	{
+		Host = "127.0.0.1", 
+		Port = 34000
+	},
+	
+	--连接：AM服务器
+	AMServer =
+	{
+		Host = "127.0.0.1", 
+		Port = 5660
+	},
+
+	--数据库连接配置
+	SQL = 
+	{ 
+		Host = "127.0.0.1", 	
+		Port = 3306, 
+		DBName = "mmo_account",
+		DBUser = "root",
+		DBPass = "123456",
+	}
+}

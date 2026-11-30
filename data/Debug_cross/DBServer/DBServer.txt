@@ -1,0 +1,61 @@
+DBServer =
+{
+	--����������
+	ServerName = "Zgame���ݷ�21",
+	ServerIndex = 21,
+	--����������ֵ����ֿ��ļ����ļ���,���·��
+	BoyNameFile = "BoyNameList.dat",
+	GirlNameFile = "GirlNameList.dat",
+	utf8=1,
+	--���ط���󶨵�ַ�Ͷ˿�
+	GateService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 22000 
+	},
+
+	--���ݷ���󶨵�ַ�Ͷ˿�
+	DBService = 
+	{ 
+		Address = "0.0.0.0", 
+		Port = 32000
+	},
+
+	--��־��������ַ�Ͷ˿�
+	LogServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207", 
+		Port = 34000
+	},
+	--�Ự��������ַ�Ͷ˿�
+	SessionServer = 
+	{ 
+		Address = "127.0.0.1", 
+        --Address = "192.168.0.207", 
+		Port = 31000
+	},
+	--���Ʒ�������ַ�Ͷ˿�
+	NameServer = 
+	{ 
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207", 
+		Port = 35000
+	},
+        --�����DB
+	DBCenter = {
+		Address = "127.0.0.1", 
+		--Address = "192.168.0.207",
+		Port = 36000
+	},
+
+	--���ݿ���������
+	SQL = 
+	{ 
+		Host = "127.0.0.1", 	
+		Port = 3306, 
+		DBName = "cq_actorz", 
+		DBUser = "root", 
+		DBPass = "123456",
+	} --123456abc
+}

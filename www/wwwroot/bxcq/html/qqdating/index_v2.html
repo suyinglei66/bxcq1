@@ -1,0 +1,164 @@
+<!--
+ * @Author: FLK
+ * @Date: 2020-10-22 16:03:38
+ * @LastEditTime: 2020-10-29 16:20:00
+ * @LastEditors: FLK
+ * @Description: 
+ * @FilePath: \GameApp2-YY\template\web\index.html
+ * @symbol_custom_string_obkoro1: 可以输入预定的版权声明、个性签名、空行等
+-->
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>冰雪传奇</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="full-screen" content="true" />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <link rel="icon" href="favicon.ico?v=1">
+    <style>
+        html, body {
+            -ms-touch-action: none;
+            background: #000000;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+        }
+        .toast  {
+
+    border-radius: 5px;
+
+    position: fixed;
+
+    top: 50%;
+
+    left: 50%;
+
+    -webkit-transform: translate(-50%, -50%);
+
+    -ms-transform: translate(-50%,-50%);
+
+    -moz-transform: translate(-50%,-50%);
+
+    -o-transform: translate(-50%,-50%);
+
+    transform: translate(-50%, -50%);
+
+    z-index: 12;
+
+    padding: 5px 10px;
+
+    line-height: 20px;
+
+    font-size: 16px;
+
+    text-align: center;
+
+}
+    </style>
+</head>
+
+<body>
+    <div id="mainDiv" style="margin: auto;width: 100%;height: 100%;" class="egret-player" data-entry-class="Main" data-orientation="auto" data-scale-mode="noScale" data-frame-rate="60" data-content-width="1920"
+data-content-height="1280" data-multi-fingered="2" data-show-fps="false" data-show-log="false" data-show-fps-style="x:0,y:0,size:12,textColor:0xffffff,bgAlpha:0.9">
+<div id="logDiv" style="position:absolute;width: 100%;height: 100%;">
+<table align="center" id="loadLabel" style="color: #28ee01;font-size: 20px;padding-top: 150px">
+<tr>
+    <td><img id="bgImg" align="center" src="logoimg.png?v=1" /></td>
+</tr>
+<tr>
+    <td id="label" style="text-align: center">首次加载时间较长……请耐心等待<br/>加载完成送：裁决之杖、龙纹剑、骨玉权杖</td>
+</tr>
+<tr>
+    <td align="center">
+        <div style="width: 100px;height: 6px;background-color: #ffffff">
+<div id="bar1" style="width: 30px;height: 6px;background-color: #ff7700;float:left">
+</div>
+</div>
+</td>
+</tr>
+<tr>
+    <td align="center">
+        <div align="center" style="width: 100px;height: 6px;background-color: #ffffff">
+<div id="bar2" style="width: 70px;height: 6px;background-color: #28ee01;float:left">
+</div>
+</div>
+</td>
+</tr>
+
+
+</table>
+</div>
+
+</div>
+</div>
+<script src="https://minigame.qq.com/plat/social_hall/js/jquery.js"></script>
+<script src="https://minigame.qq.com/plat/social_hall/js/jquery.pm.js"></script>
+<script src="https://minigame.qq.com/plat/social_hall/app_frame/qqgamelib.js"></script>
+<script>
+    var bar1Width = 0;
+    var bar2Width = 0;
+    var setIntervalId = 0;
+    function updateBar() {
+        var bar1 = document.getElementById("bar1");
+        bar1Width += 30;
+        if (bar1Width > 100) {
+            bar1Width = 0;
+        }
+        bar1.style.width = bar1Width + "px";
+        var bar2 = document.getElementById("bar2");
+        bar2Width += 3;
+        if (bar2Width > 100) {
+            return;
+        }
+        bar2.style.width = bar2Width + "px";
+    }
+    function starBar() {
+        setIntervalId = self.setInterval(updateBar, 100);
+        // window.clearInterval(int);
+    }
+    function downloadFunction() {
+        // window.open("");
+    }
+    function removeLogDiv() {
+        window.clearInterval(setIntervalId);
+        var logDiv = document.getElementById("logDiv");
+        var mainDiv = document.getElementById("mainDiv");
+        if (logDiv && mainDiv) {
+            mainDiv.removeChild(logDiv);
+        }
+
+    }
+    window.onload = function () {
+        if ((typeof (Worker) !== "undefined")) {
+            starBar();
+            // window["loginType"] = 1;////测试 0=测试 1 正式
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = false;
+            s.addEventListener('load', function () {
+                s.parentNode.removeChild(s);
+                s.removeEventListener('load', arguments.callee, false);
+            }, false);
+            s.src = 'index.js?v=' + Math.random();
+            document.body.appendChild(s);
+        } else {
+            //创建标签
+            var loadLabel = document.getElementById("loadLabel");
+            if (loadLabel) {
+                loadLabel.style = "padding-top: 50px";
+                var tipsTD = document.getElementById("label");
+                tipsTD.innerHTML = '<img onclick="downloadFunction()" style="padding-top: -300px;" src="xiazaiweiduan.png?v=1"/>';
+            }
+        }
+    }
+</script>
+
+</body>
+
+</html>

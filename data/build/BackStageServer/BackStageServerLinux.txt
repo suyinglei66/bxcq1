@@ -1,0 +1,24 @@
+﻿BackServer = 
+{
+	spguid = 1,		--默认的spid
+
+	--监听：服务器参数配置
+	Server = 
+	{ 
+		ServiceName="BackStageServer",
+		BindAddress = "0.0.0.0", 
+		Port = 8500 ,
+		HttpPort = 111,
+	},
+
+	--数据库连接相关
+	SQL = 
+	{ 
+		Host = "127.0.0.1",
+		Port = 3306, 
+		DBName = "zgame_command", 
+		DBUser = "root", 
+		DBPass = "123456",
+		utf8=1,
+	},
+}

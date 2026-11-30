@@ -1,0 +1,83 @@
+<!--
+ * @Author: your name
+ * @Date: 2020-10-22 15:05:08
+ * @LastEditTime: 2020-10-27 15:15:52
+ * @LastEditors: Please set LastEditors
+ * @Description: In User Settings Edit
+ * @FilePath: \GameApp2-YY\index.html
+-->
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>冰雪传奇</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="full-screen" content="true" />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <style>
+        html, body {
+            -ms-touch-action: none;
+            background: #000000;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="mainDiv" style="margin: auto;width: 100%;height: 100%;" class="egret-player" data-entry-class="Main" data-orientation="landscape" data-scale-mode="fixedHeight" data-frame-rate="30"
+data-content-width="1334" data-content-height="750" data-multi-fingered="2" data-show-fps="false" data-show-log="false" data-show-fps-style="x:0,y:0,size:12,textColor:0xffffff,bgAlpha:0.9">
+<div id="logDiv" style="position:absolute;width: 100%;height: 100%;">
+<table align="center" id="loadLabel" style="color: #28ee01;font-size: 20px;padding-top: 150px">
+<tr>
+    <td>
+        <img id="bgImg" align="center" src="logoimg.png?v=1" />
+    </td>
+</tr>
+<tr>
+    <td id="label" style="text-align: center"> 首次加载时间较长……请耐心等待
+<br/> 加载完成送：裁决之杖、龙纹剑、骨玉权杖
+</td>
+</tr>
+<tr>
+    <td align="center">
+        <div style="width: 100px;height: 6px;background-color: #ffffff">
+<div id="bar1" style="width: 30px;height: 6px;background-color: #ff7700;float:left">
+</div>
+</div>
+</td>
+</tr>
+<tr>
+    <td align="center">
+        <div align="center" style="width: 100px;height: 6px;background-color: #ffffff">
+<div id="bar2" style="width: 70px;height: 6px;background-color: #28ee01;float:left">
+</div>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+<script>
+    window.onload = function () {
+        var s = document.createElement('script');
+        s.type = 'text/javascript';
+        s.async = false;
+        s.addEventListener('load', function () {
+            s.parentNode.removeChild(s);
+            s.removeEventListener('load', arguments.callee, false);
+        }, false);
+        s.src = 'index.js?v=' + Math.random();
+        document.body.appendChild(s);
+    }
+</script>
+</body>
+
+</html>

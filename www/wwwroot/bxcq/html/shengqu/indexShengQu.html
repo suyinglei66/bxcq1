@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta http-equiv="Access-Control-Allow-Origin" content="*">
+
+    <title>复古冰雪</title>
+    <style>
+    html, body {
+            -ms-touch-action: none;
+            background: #000000;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+            background-image:url(resource_Publish/login/loding.jpg);
+            background-position: center center ;/**居中**/
+            background-repeat:no-repeat;/**图片不重复**/
+        }
+    </style>
+
+</head>
+
+<body>
+    <script type="text/javascript">
+        function checkstatus(stat) {
+            if (stat.CAS_LOGIN_STATE + "" == "1" || stat.SECURE_CAS_LOGIN_STATE + "" == "1") {
+                var xhr = new XMLHttpRequest();
+                xhr.open("GET", "https://cas.sdo.com/cas/login?gateway=true&appid=1100012&appArea=1&service=https%3a%2f%2fddcq.jijiagames.com%2findexSDO.html", true);
+                xhr.send(null);
+            } else {//非登录状态
+                let srcStr = 'https://login.sdo.com/sdo/Login/LoginFrameFC.php?pm=2&appId=1100012&areaId=1&target=iframe&returnURL=https%3a%2f%2fddcq.jijiagames.com%2findexSDO.html';
+                var div = document.createElement("div");
+                div.id = "iframeLogin";
+                div.innerHTML = '<iframe id="main" scrolling="no" noresize="true" frameborder="0" align="middle" style="width: 100%;height: 100%;;div:focus{outline:none}" src=' + srcStr + '></iframe>';
+                div.style.position = "relative";
+                div.style.width = "100%";
+                div.style.height = "400px";
+                div.style.paddingTop = "200px";
+                document.onselectstart = new Function("return false");
+                document.body.appendChild(div);
+            }
+        }
+    </script>
+
+<script type="text/javascript" src="http://cas.sdo.com/cas/loginStateService?method=checkstatus"></script>
+
+</body>
+
+</html>

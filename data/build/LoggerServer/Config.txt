@@ -1,0 +1,30 @@
+﻿Config=
+{
+   --登录Url
+    login_url="api.ms.longchen80.com/",
+   --快捷禁言时间
+    gagtime=5,
+
+   --如果不需要转发协议 内容为空
+   --0：360 1：YY接口 2：4399 3:91w
+    sid=3,
+
+   --num类型 0：不推送只列表显示 1：推送并且不显示列表 2：推送并且显示列表
+    num=2,
+
+   --TCP端口
+    TcpPort=0,
+
+   --post操作Url
+    post_url="http://chat.ms.longchen80.com/game/chat/push",
+
+   --游戏标识
+    gkey="ms",
+
+   --签名(双方协定)
+    sign="adaedff05116cb2d93630151aa15f449",
+
+
+   --监测的服务器的范围,支持多个范围，比如1到100，201-300，用,分开
+    servers={10000,10001,10009}, 
+}

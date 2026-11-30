@@ -1,0 +1,29 @@
+﻿LoggerServer = 
+{
+	--监听：服务器参数配置
+	Server = 
+	{ 
+		BindAddress = "0.0.0.0", 
+		Port = 34000 ,
+		ServiceName="LoggerServer",
+	},
+	
+	--监听：发送聊天消息给工具
+	ChatLog = 
+	{ 
+		ServiceName="LogServer",
+		BindAddress = "0.0.0.0", 
+		Port = 35010,
+	},
+
+	--数据库连接相关
+	SQL = 
+	{
+		Host = "127.0.0.1", 	
+		Port = 3306, 
+		DBName = "log_s1", 
+		DBUser = "root", 
+		DBPass = "123456",
+		utf8=1,
+	},
+}

@@ -1,0 +1,53 @@
+{
+  "engineVersion": "5.3.10",
+  "compilerVersion": "5.3.10",
+  "template": {},
+  "target": {
+    "current": "web"
+  },
+  "modules": [
+    {
+      "name": "egret"
+    },
+    {
+      "name": "eui"
+    },
+    {
+      "name": "assetsmanager"
+    },
+    {
+      "name": "game"
+    },
+    {
+      "name": "socket"
+    },
+    {
+      "name": "tween"
+    },
+    {
+      "name": "promise"
+    },
+    {
+      "name": "jszip",
+      "path": "../libsrc/jszip"
+    },
+    {
+      "name": "gamelib",
+      "path": "../libsrc/gamelib"
+    }
+  ],
+  "eui": {
+    "exmlRoot": [
+      "resource/eui_skins"
+    ]
+  },
+  "vivo": {
+    "usePlugin": true
+  },
+  "targets": {
+    "android": {
+      "appname": "bxcq",
+      "packagename": "com.companyname"
+    }
+  }
+}

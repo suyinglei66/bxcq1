@@ -1,0 +1,84 @@
+<html>
+<title>复古冰雪</title>
+
+<head>
+    <meta charset="utf8">
+    <style>
+        html, body {
+            background: #000000;
+        }
+    </style>
+<script type="text/javascript">
+    window.onload = function () {
+        var urlHead = 'http://';
+        if (location.protocol.indexOf("https:") != -1) {
+            urlHead = 'https://';
+        }
+        window["game"] = 'DDCQ';//游戏编号
+        window["loginType"] = 1;//登录类型0:测试；//1:正式
+        window["game"] = '10004';//游戏编号
+        window["pf"] = "4366"; //平台名称
+        window["pfID"] = 10004; //平台Id 
+        window["reportUrl"] = urlHead + "dbgamepush.bigrnet.com";//上报接口
+        window['userInfo'] = {};
+        var urlData = window.location.search;
+        if (urlData.indexOf("?") != -1) {
+            urlData = urlData.substr(1);
+            var strs = urlData.split("&");
+            for (var i = 0; i < strs.length; i++) {
+                window['userInfo'][strs[i].split("=")[0]] = unescape(strs[i].split("=")[1]);
+            }
+        }
+        window['userInfo']['uid'] = window['userInfo']['account'];
+        window['userInfo']['isBingcard'] = window['userInfo']['is_adult'];//实名认证
+        window['userInfo']['isBingPhone'] = window['userInfo']['bind_cellphone'];//手机绑定
+        window['loginWay'] = window['userInfo']['client'] == 1;//登录方式   0:页游，1:微端
+        // window['userInfo']['uid']=123456;
+        // window['userInfo']['server']='t4';
+        var loginType = window['loginWay'] ? 1 : 0;
+        var reportType = 0;
+        var isHtml = false;
+
+        if ((typeof (Worker) !== "undefined") && window.XMLHttpRequest) {
+            reportType = 10000;
+            isHtml = true;
+        } else {
+            reportType = 10003;
+            isHtml = false;
+        }
+        var msgInfo = {
+            type: reportType,
+            counter: window["pfID"],
+            env: window["game"] + "|" + loginType + "",
+            time: Date.parse(new Date().toString()) / 1000,
+            result: true
+        };
+        // msgInfo['data'] = { uid: window['userInfo']['uid'], serverAlias: window['userInfo']['server'] };
+        // var str = JSON.stringify(msgInfo);
+        var str = '{"type":' + reportType + ',"counter":10004,"env":"10004|' + loginType + '","time":' + msgInfo.time + ',"result":1,"data":{"uid":"' + window['userInfo']['uid'] + '","serverAlias":"' + window['userInfo']['server'] + '"}}'
+        // var str = 'msg: {"type":' + reportType + ',"counter":10004,"env":"10004|' + loginType + '","time":' + msgInfo.time + ',"result":true,"data":{"uid": ' + window['userInfo']['uid'] + ',"serverAlias":"' + window['userInfo']['server'] + '"}}'
+        // isHtml = false;
+        // console.log(urlHead)
+        if (isHtml) {
+            var xhr = new XMLHttpRequest();
+            xhr.onreadystatechange = function () {//服务器返回值的处理函数，此处使用匿名函数进行实现
+                if (xhr.readyState == 4 && xhr.status == 200) {//
+                }
+            };
+            xhr.open("GET", window["reportUrl"] + "?msg=" + str, true);//提交get请求到服务器
+            xhr.send(null);
+            window.location.replace("gameapp.html" + window.location.search);
+        } else {
+            var type = "http";
+            if(urlHead == "http://"){
+               type = "https";
+            }
+            window.open('http://dbgamepush.bigrnet.com/4366/download.php?msg=' + str + '&type=""');
+            window.location.replace(urlHead + 'dbgamepush.bigrnet.com/4366/download.php?msg=' + str + "&type=" + type);
+            
+        }
+    }
+</script>
+</head>
+
+</html>

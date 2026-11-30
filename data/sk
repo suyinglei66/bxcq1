@@ -1,0 +1,57 @@
+#!/bin/bash
+
+HOSTNAME="localhost"
+PORT="3306"
+USERNAME="root"
+PASSWORD="123456"
+
+DB1="actor_c1001"
+DB2="actor_cross1"
+DB3="log_s1"
+DB4="mmo_account"
+DB5="bx_web"
+DB6="zgame_amdb"
+DB7="zgame_command"
+DB8="zgame_name"
+DB9="actor_c1002"
+
+
+#创建数据库
+#sql="GRANT ALL PRIVILEGES ON *.* TO '${USERNAME}'@'%' IDENTIFIED BY '${PASSWORD}'WITH GRANT OPTION;"
+#sql0="FLUSH   PRIVILEGES;"
+sql1="create database ${DB1} DEFAULT CHARACTER SET utf8;"
+sql2="create database ${DB2} DEFAULT CHARACTER SET utf8;"
+sql3="create database ${DB3} DEFAULT CHARACTER SET utf8;"
+sql4="create database ${DB4} DEFAULT CHARACTER SET utf8;"
+sql5="create database ${DB5} DEFAULT CHARACTER SET utf8;"
+sql6="create database ${DB6} DEFAULT CHARACTER SET utf8;"
+sql7="create database ${DB7} DEFAULT CHARACTER SET utf8;"
+sql8="create database ${DB8} DEFAULT CHARACTER SET utf8;"
+sql9="create database ${DB9} DEFAULT CHARACTER SET utf8;"
+
+
+#mysql -u${USERNAME} -p${PASSWORD} -e "${sql}"
+#mysql -u${USERNAME} -p${PASSWORD} -e "${sql0}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql1}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql2}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql3}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql4}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql5}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql6}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql7}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql8}"
+mysql -h${HOSTNAME} -P${PORT} -u${USERNAME} -p${PASSWORD} -e "${sql9}"
+
+
+#还原数据库
+mysql -u${USERNAME} -p${PASSWORD} ${DB1} < /www/backup/database/actor_c1001.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB2} < /www/backup/database/actor_cross1.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB3} < /www/backup/database/log_s1.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB4} < /www/backup/database/mmo_account.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB5} < /www/backup/database/bx_web.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB6} < /www/backup/database/zgame_amdb.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB7} < /www/backup/database/zgame_command.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB8} < /www/backup/database/zgame_name.sql
+mysql -u${USERNAME} -p${PASSWORD} ${DB9} < /www/backup/database/actor_c1001.sql
+
+
