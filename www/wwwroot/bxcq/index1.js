@@ -309,7 +309,31 @@ function loginFunction() {
 
 function payFunction(param) {
 	console.log(param);
-	window.open('./pay/?productId='+param.productId+'&productName='+param.productName+'&amount='+param.amount+'&actorid='+param.gameExtra+'&serverId='+param.serverId,'_blank');
+	var q = 'productId=' + encodeURIComponent(param.productId || '')
+		+ '&productName=' + encodeURIComponent(param.productName || '')
+		+ '&amount=' + encodeURIComponent(param.amount || '')
+		+ '&actorid=' + encodeURIComponent(param.gameExtra || '')
+		+ '&serverId=' + encodeURIComponent(param.serverId || '');
+	var xhr = new XMLHttpRequest();
+	xhr.open('GET', './pay/index.php?' + q, true);
+	xhr.onreadystatechange = function () {
+		if (xhr.readyState === 4) {
+			showPayTip(xhr.responseText || '充值失败');
+		}
+	};
+	xhr.send();
+}
+function showPayTip(text) {
+	var old = document.getElementById('payTip');
+	if (old && old.parentNode) old.parentNode.removeChild(old);
+	var tip = document.createElement('div');
+	tip.id = 'payTip';
+	tip.textContent = text;
+	tip.style.cssText = 'position:fixed;left:50%;top:18%;transform:translateX(-50%);z-index:99999;padding:12px 28px;background:rgba(0,0,0,0.75);color:#28ee01;font-size:22px;border-radius:8px;pointer-events:none;';
+	document.body.appendChild(tip);
+	setTimeout(function () {
+		if (tip.parentNode) tip.parentNode.removeChild(tip);
+	}, 1600);
 }
 
 //4.工具类
